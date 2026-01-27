@@ -8,7 +8,7 @@ By using this extension, you can verify whether a particular user has subscribed
 
 ## Functions
 
-This module offers a collection of functions designed to address specific tasks and provide utilities for various purposes. Explore the available functions to make the most of the functionalities provided by this module.
+The following function can be used to check a license:
 
 * [GooglePlayPassLicensing_CheckLicense](home#googleplaypasslicensing_checklicense)
 
